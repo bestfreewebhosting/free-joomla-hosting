@@ -41,13 +41,13 @@ The official Joomla 6 technical requirements specify:
 
 Check the current official requirements before deployment because supported versions can change.
 
-**Official reference:** https://manual.joomla.org/docs/next/get-started/technical-requirements/
+**Official Joomla technical documentation:** Refer to the documentation for the Joomla version you plan to install.
 
 ### Joomla 5
 
 Joomla 5 has different minimum requirements from Joomla 6. For example, its PHP minimum is lower. If you are installing Joomla 5, consult the official Joomla 5 requirements rather than assuming Joomla 6 requirements apply.
 
-**Official reference:** https://manual.joomla.org/docs/5.4/get-started/technical-requirements/
+**Official Joomla technical documentation:** Refer to the documentation for the Joomla version you plan to install.
 
 ## Who Can Use Free Joomla Hosting?
 
@@ -100,8 +100,7 @@ GoogieHost advertises a free hosting plan with a Joomla one-click installer. Its
 
 Plan details can change. Verify the current limits and available PHP/database versions on the provider's website before relying on them.
 
-**Provider page:** https://googiehost.com/free-joomla-hosting  
-**General free hosting details:** https://googiehost.com/freehosting
+**GoogieHost:** [Visit GoogieHost]( https://googiehost.com/blog/go/googiehost-lifetime )
 
 ### Joomla Version Compatibility: Read This First
 
