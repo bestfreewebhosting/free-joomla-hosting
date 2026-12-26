@@ -163,13 +163,6 @@ Remove unused backups and extensions only after keeping a safe copy. If the site
 
 Confirm SSL is active for the exact domain and that the domain points to the correct hosting account. Then check Joomla's site URL and any HTTPS redirect rules.
 
-## Official Joomla Resources
-
-- Joomla documentation: https://docs.joomla.org/
-- Joomla technical requirements: https://manual.joomla.org/docs/next/get-started/technical-requirements/
-- Joomla downloads: https://downloads.joomla.org/
-- Joomla forum: https://forum.joomla.org/
-
 ## Purpose of This Repository
 
 This repository is an independent educational guide to free Joomla hosting. It explains the requirements, setup process, limitations, and checks that users should perform before choosing a free hosting provider.
