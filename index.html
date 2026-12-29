@@ -3,14 +3,210 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Free Joomla Hosting Guide</title>
-  <meta name="description" content="A practical guide to free Joomla hosting, technical requirements, installation, and hosting considerations.">
+  <meta name="description" content="Learn how to choose free Joomla hosting, check Joomla 5 and 6 server requirements, install Joomla, and understand free hosting limitations.">
+  <meta name="robots" content="index,follow">
+  <title>Free Joomla Hosting: Requirements, Setup & Guide</title>
+  <style>
+    :root{color-scheme:light;--ink:#172033;--muted:#5c667a;--line:#e4e8ef;--blue:#2457d6;--pale:#f4f7ff;--green:#147a55}
+    *{box-sizing:border-box}
+    body{margin:0;font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:#fff}
+    a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+    .wrap{width:min(1080px,calc(100% - 40px));margin:auto}
+    header{border-bottom:1px solid var(--line);background:#fff}
+    .nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:-.4px;font-size:19px}.brand span{color:var(--blue)}
+    .nav a:last-child{font-weight:650}
+    .hero{padding:76px 0 62px;background:linear-gradient(135deg,#f4f7ff 0%,#fff 70%)}
+    .eyebrow{color:var(--blue);font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:1.2px}
+    h1{font-size:clamp(36px,6vw,58px);line-height:1.08;letter-spacing:-1.8px;max-width:850px;margin:14px 0 20px}
+    .hero p{max-width:760px;color:var(--muted);font-size:18px;margin:0 0 28px}
+    .button{display:inline-block;background:var(--blue);color:#fff;padding:12px 20px;border-radius:8px;font-weight:700}
+    .button:hover{background:#1946b8;text-decoration:none}
+    .notice{border:1px solid #dce5ff;background:#fff;border-radius:12px;padding:17px 20px;color:#34415a;max-width:850px;margin-top:28px}
+    main{padding:48px 0 70px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:48px}
+    h2{font-size:28px;line-height:1.25;letter-spacing:-.5px;margin:0 0 14px}
+    h3{font-size:19px;margin:28px 0 8px}
+    p{margin:0 0 16px}.muted{color:var(--muted)}
+    section{margin:0 0 42px;scroll-margin-top:24px}
+    ul,ol{padding-left:22px}li{margin:7px 0}
+    .toc{position:sticky;top:24px;align-self:start;border:1px solid var(--line);border-radius:12px;padding:20px}
+    .toc strong{display:block;margin-bottom:10px}.toc a{display:block;padding:5px 0;color:#46516a;font-size:14px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .tile{border:1px solid var(--line);border-radius:12px;padding:18px;background:#fff}
+    .tile strong{display:block;margin-bottom:5px}.tile p{font-size:14px;color:var(--muted);margin:0}
+    .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+    table{width:100%;border-collapse:collapse;min-width:480px}
+    th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+    th{background:#f7f8fb;font-size:14px}tr:last-child td{border-bottom:0}
+    .callout{padding:18px 20px;border-left:4px solid var(--green);background:#f1faf6;border-radius:0 10px 10px 0}
+    .cta{background:var(--pale);border:1px solid #dce5ff;border-radius:14px;padding:26px}
+    footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:14px}
+    @media(max-width:760px){.layout{grid-template-columns:1fr}.toc{position:static;order:-1}.hero{padding:54px 0 44px}.grid{grid-template-columns:1fr}.nav{height:auto;padding:18px 0;align-items:flex-start;flex-direction:column}}
+  </style>
 </head>
 <body>
-  <main>
-    <h1>Free Joomla Hosting: A Practical Guide</h1>
-    <p>This repository provides an independent guide to Joomla hosting requirements, installation, compatibility checks, and the limitations of free hosting plans.</p>
-    <p>See the README file in this repository for the full guide.</p>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#" aria-label="Free Joomla Hosting Guide">Free <span>Joomla</span> Hosting Guide</a>
+      <a href="#requirements">Joomla requirements</a>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Beginner-friendly hosting resource</div>
+      <h1>Free Joomla Hosting: A Practical Guide</h1>
+      <p>Understand what Joomla needs from a hosting server, how to check a free plan before signing up, and how to install your site without overlooking important compatibility and security details.</p>
+      <a class="button" href="#getting-started">Explore the setup guide</a>
+      <div class="notice"><strong>Before you install:</strong> A hosting plan that says “Joomla supported” may not support every Joomla release. Check the exact PHP version, database version, memory limit, and installer version first.</div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <div class="layout">
+      <article>
+        <section id="why">
+          <h2>Why Joomla Hosting Requirements Matter</h2>
+          <p>Joomla is a PHP-based content management system. It needs a compatible PHP runtime, a supported database, writable storage, and a correctly configured web server. If any of these are incompatible, installation or updates can fail.</p>
+          <p>Checking the server before you begin can help prevent blank pages, database connection errors, and avoidable migration work.</p>
+        </section>
+
+        <section id="checklist">
+          <h2>What to Check Before Choosing Free Joomla Hosting</h2>
+          <div class="grid">
+            <div class="tile"><strong>PHP version</strong><p>Check the exact version available and selectable for your domain.</p></div>
+            <div class="tile"><strong>Database support</strong><p>Confirm the database type, version, and number of databases included.</p></div>
+            <div class="tile"><strong>Memory and storage</strong><p>Review PHP memory limits and space for core files, extensions, media, and backups.</p></div>
+            <div class="tile"><strong>SSL and control panel</strong><p>Look for HTTPS support, file management, database tools, and PHP settings.</p></div>
+            <div class="tile"><strong>Bandwidth and limits</strong><p>Understand monthly transfer limits, inode limits, and resource policies.</p></div>
+            <div class="tile"><strong>Backups and installer</strong><p>Check backup options and which Joomla version the one-click installer provides.</p></div>
+          </div>
+        </section>
+
+        <section id="requirements">
+          <h2>Joomla Technical Requirements</h2>
+          <p>Requirements differ between Joomla releases. Confirm the official requirements for the exact version you plan to install instead of assuming that one set of server specifications applies to every release.</p>
+          <h3>Joomla 6</h3>
+          <ul>
+            <li>PHP 8.3 or newer</li>
+            <li>MySQL 8.0.13 or newer, MariaDB 10.4 or newer, or PostgreSQL 12 or newer</li>
+            <li>Apache 2.4 or Nginx 1.26</li>
+            <li>A PHP memory limit of 256 MB is recommended</li>
+          </ul>
+          <h3>Joomla 5</h3>
+          <p>Joomla 5 has different minimum requirements, including a lower PHP minimum than Joomla 6. Check the requirements for your chosen Joomla 5 release before installing.</p>
+          <div class="callout"><strong>Compatibility tip:</strong> “PHP 8.x” is not enough information to confirm Joomla 6 compatibility. Verify that PHP 8.3 or newer is actually available on your hosting account.</div>
+        </section>
+
+        <section id="suitable">
+          <h2>Who Can Use Free Joomla Hosting?</h2>
+          <p>A free plan can be useful for learning the Joomla dashboard, testing a template, practising installation, creating a small portfolio, or building a basic demo site.</p>
+          <p>It may not be the right choice for a business-critical website, a busy online store, or a project that needs guaranteed uptime, substantial resources, and responsive support.</p>
+        </section>
+
+        <section id="getting-started">
+          <h2>How to Install Joomla on a Free Hosting Account</h2>
+          <ol>
+            <li>Check that the hosting environment meets the requirements of your chosen Joomla release.</li>
+            <li>Connect a domain or use a subdomain provided by the host.</li>
+            <li>Enable SSL and confirm that the domain loads over HTTPS.</li>
+            <li>Open the hosting control panel's application installer, if Joomla is listed.</li>
+            <li>Select the domain and installation directory.</li>
+            <li>Create a strong, unique administrator password.</li>
+            <li>Complete the installation and confirm that both the website and administrator area load.</li>
+            <li>Apply available updates and create an independent backup.</li>
+          </ol>
+          <p>If the installer does not offer a Joomla version compatible with the server, do not force the installation. Use a compatible release or a hosting environment that meets the current requirements.</p>
+        </section>
+
+        <section id="example">
+          <h2>Example: GoogieHost Free Hosting</h2>
+          <p>GoogieHost advertises a free hosting plan with a Joomla one-click installer. The published plan details include the following; verify current limits and selectable software versions before relying on them.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Feature</th><th>Published plan detail</th></tr></thead>
+              <tbody>
+                <tr><td>Price</td><td>Free</td></tr>
+                <tr><td>Storage</td><td>1,000 MB NVMe SSD</td></tr>
+                <tr><td>Monthly bandwidth</td><td>100 GB</td></tr>
+                <tr><td>Database</td><td>1 MySQL database with phpMyAdmin</td></tr>
+                <tr><td>PHP</td><td>PHP 8.x (check exact selectable version)</td></tr>
+                <tr><td>Web server</td><td>LiteSpeed</td></tr>
+                <tr><td>SSL and control panel</td><td>Free SSL and DirectAdmin</td></tr>
+                <tr><td>Domain</td><td>Free subdomain or your own domain</td></tr>
+                <tr><td>Joomla</td><td>One-click installer advertised</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>For Joomla 6, verify PHP 8.3 or newer, the database version, memory settings, and the Joomla version offered by the installer. The general label “PHP 8.x” does not confirm those details.</p>
+          <div class="cta">
+            <h3>Want to check the hosting plan?</h3>
+            <p>Review the provider's current plan details and confirm compatibility before installing Joomla.</p>
+            <a class="button" href="https://googiehost.com/blog/go/googiehost-lifetime" target="_blank" rel="nofollow sponsored noopener">Visit GoogieHost</a>
+          </div>
+        </section>
+
+        <section id="comparison">
+          <h2>Free Hosting vs Paid Joomla Hosting</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Consideration</th><th>Free hosting</th><th>Paid hosting</th></tr></thead>
+              <tbody>
+                <tr><td>Starting cost</td><td>Usually $0</td><td>Recurring fee</td></tr>
+                <tr><td>Resources</td><td>Limited and plan-dependent</td><td>Often higher or configurable</td></tr>
+                <tr><td>Support</td><td>May be limited</td><td>Usually more support options</td></tr>
+                <tr><td>Backups</td><td>May be limited; verify first</td><td>More backup options may be available</td></tr>
+                <tr><td>Best suited for</td><td>Learning, testing, small demos</td><td>Business sites and growing projects</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="security">
+          <h2>Joomla Security and Maintenance Checklist</h2>
+          <ul>
+            <li>Keep Joomla core, templates, and extensions updated.</li>
+            <li>Use trusted extensions and remove anything you no longer need.</li>
+            <li>Use a unique administrator username and strong password.</li>
+            <li>Confirm HTTPS works and SSL renews correctly.</li>
+            <li>Keep copies of both website files and the database.</li>
+            <li>Test restoring a backup instead of assuming it works.</li>
+            <li>Review the host's acceptable-use policy and resource limits.</li>
+          </ul>
+        </section>
+
+        <section id="problems">
+          <h2>Common Free Joomla Hosting Problems</h2>
+          <h3>Joomla installer is missing</h3><p>The provider may not include Joomla in its installer catalogue. Check the control panel or ask the provider about supported installation methods.</p>
+          <h3>PHP version is incompatible</h3><p>Select a supported PHP version if available. If the required version is not offered, that hosting environment is not suitable for that Joomla release.</p>
+          <h3>Database connection error</h3><p>Check the database name, username, password, hostname, and assigned privileges. The database hostname may not be localhost.</p>
+          <h3>Not enough storage or memory</h3><p>Review usage and plan limits. If the site regularly exceeds them, consider a more suitable hosting environment.</p>
+        </section>
+
+        <section id="about">
+          <h2>About This Guide</h2>
+          <p>This is an independent educational resource about free Joomla hosting. It explains technical requirements, setup steps, common limitations, and checks to make before choosing a provider. Provider features are examples, not guarantees of performance, availability, or compatibility.</p>
+        </section>
+      </article>
+
+      <aside class="toc" aria-label="On this page">
+        <strong>On this page</strong>
+        <a href="#why">Why requirements matter</a>
+        <a href="#checklist">Hosting checklist</a>
+        <a href="#requirements">Joomla requirements</a>
+        <a href="#suitable">Who free hosting suits</a>
+        <a href="#getting-started">Installation steps</a>
+        <a href="#example">GoogieHost example</a>
+        <a href="#comparison">Free vs paid hosting</a>
+        <a href="#security">Security checklist</a>
+        <a href="#problems">Common problems</a>
+        <a href="#about">About this guide</a>
+      </aside>
+    </div>
   </main>
+
+  <footer>
+    <div class="wrap">Independent Joomla hosting guide. Always verify current server requirements and provider plan limits before installing.</div>
+  </footer>
 </body>
 </html>
